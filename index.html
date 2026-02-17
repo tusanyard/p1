@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Notebook & Slide Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>Notebook & Slide Store</h2>
+        <div>
+            Cart: <span id="cart-count">0</span> |
+            Total: $<span id="total-price">0</span>
+            <button onclick="logout()">Logout</button>
+        </div>
+    </nav>
+
+    <section class="products">
+
+        <div class="card">
+            <img src="Gemini_Generated_Image_vu3djpvu3djpvu3d.png" alt="Notebook">
+            <h3>Notebook</h3>
+            <p>$5</p>
+            <button onclick="addToCart('Notebook', 5)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="Gemini_Generated_Image_ph7ndiph7ndiph7n.png" alt="Presentation Slides">
+            <h3>Presentation Slides</h3>
+            <p>$10</p>
+            <button onclick="addToCart('Slides', 10)">Add to Cart</button>
+        </div>
+
+    </section>
+
+    <section class="cart-section">
+        <h2>Your Cart</h2>
+        <ul id="cart-items"></ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
